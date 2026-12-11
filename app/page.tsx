@@ -57,7 +57,8 @@ export default function Home() {
               <p>A missing ID used to mean searching through scattered posts. Our team built one place to report an item, add a photo, and search by category.</p>
               <p>I was the full-stack developer on our three-person team. The React Native app connects to a Django REST API that keeps each report’s location, status, and reference code together.</p>
               <p className="stack">React Native · Django REST Framework · PostgreSQL</p>
-              <div className="sources"><a href={github + '/LostAndFound---Frontend'}>App source</a><a href={github + '/LostAndFound---Backend'}>API source</a></div>
+              <p className="demo-note">Search sample reports or add one of your own. No account required.</p>
+              <div className="sources"><a className="launch" href="/apps/findit/index.html">Try FindIt</a><a href={github + '/LostAndFound---Frontend'}>App source</a><a href={github + '/LostAndFound---Backend'}>API source</a></div>
             </div>
             <div className="media-column">
               <Demo title="FindIt" file="lostandfound" width={1908} height={742}/>
@@ -70,19 +71,21 @@ export default function Home() {
               <p className="kicker">E-commerce</p><h3>ShopStore</h3>
               <p>A storefront with a cart, simulated checkout, and order history. The Express API builds order lines from cart items and calculates discounts and totals before saving the order.</p>
               <p className="stack">React · Node.js / Express · PostgreSQL · Prisma</p>
-              <div className="sources"><a href={github + '/ecommerce'}>Storefront and API source</a></div>
+              <div className="sources"><a className="launch" href="https://ecommerce-two-omega-63.vercel.app/">Open ShopStore</a><a href={github + '/ecommerce'}>Storefront and API source</a></div>
             </article>
             <article>
               <div className="media-column"><Demo title="EduForge" file="eduforge" width={1914} height={966}/><p className="caption">Course workspace walkthrough <span>25 sec</span></p></div>
               <p className="kicker">Learning management</p><h3>EduForge</h3>
               <p>A course workspace for organizing learning materials and tracking assignments. I worked on the interface and PostgreSQL data model, and configured the app for deployment on Render.</p>
-              <p className="stack">PostgreSQL · Render</p>
+              <p className="stack">React Native · Expo · Django · PostgreSQL</p>
+              <p className="demo-note">Explore sample courses and assignments as a student.</p>
+              <div className="sources"><a className="launch" href="/apps/eduforge/index.html">Try EduForge</a><a href={github + '/EduForgeLocal'}>Project source</a></div>
             </article>
           </div>
           <article className="compact">
             <div><p className="kicker">Cryptography coursework</p><h3>ElGamal messaging</h3></div>
             <p>A student portal that encrypts a message with an administrator’s public key. I built it to explore how public-key encryption works in a web application.</p>
-            <div className="sources"><a href={github + '/elgamal3'}>Project source</a></div>
+            <div className="sources"><a className="launch" href="https://elgamal3.vercel.app/">Open feedback portal</a><a href={github + '/elgamal3'}>Project source</a></div>
           </article>
         </section>
 
@@ -90,8 +93,8 @@ export default function Home() {
           <h2 id="about-title" className="section-title">About</h2>
           <div>
             <p>I study Information Technology at the University of the Assumption in San Fernando, Pampanga. I like working on both sides of a feature, from the form someone fills out to the record it creates.</p>
-            <h3>Working with AI</h3>
-            <p>I used Codex to help revise this Next.js portfolio. One change was replacing three autoplaying clips with videos visitors can play and pause. Checks for the update covered the production build, mobile layout, demo controls, and résumé download.</p>
+            <p className="about-detail">For my capstone, I worked with two classmates on ParishLink. We brought appointment scheduling, document requests, and walk-in queues into one system for parish staff in Pampanga.</p>
+            <p className="about-detail">I’m open to internships and entry-level roles in web and mobile development.</p>
           </div>
         </section>
       </main>

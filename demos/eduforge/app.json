@@ -1,0 +1,1 @@
+{"expo": {"name": "EduForge", "slug": "eduforge", "version": "1.0.0", "platforms": ["web"], "web": {"bundler": "metro", "output": "single"}, "experiments": {"baseUrl": "/apps/eduforge"}}}
